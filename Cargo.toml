@@ -1,0 +1,13 @@
+[package]  
+name = "server"  
+version = "0.1.0"  
+edition = "2021"  
+  
+[dependencies]  
+  
+[profile.release]  
+opt-level = "z"     # Optimize for size  
+lto = true          # Link-time optimization  
+codegen-units = 1   # Better optimization  
+strip = true        # Remove debug symbols 
+
